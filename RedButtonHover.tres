@@ -1,0 +1,11 @@
+[gd_resource type="StyleBoxTexture" load_steps=2 format=3 uid="uid://ccmfdhln7m454"]
+
+[ext_resource type="Texture2D" uid="uid://dnsi5dd4j13bx" path="res://PNG/Red/Double/button_rectangle_depth_flat.png" id="1_s7i8k"]
+
+[resource]
+texture = ExtResource("1_s7i8k")
+texture_margin_left = 12.0
+texture_margin_top = 16.0
+texture_margin_right = 12.0
+texture_margin_bottom = 16.0
+region_rect = Rect2(0, 0, 384, 128)
